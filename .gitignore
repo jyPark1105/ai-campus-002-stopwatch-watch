@@ -1,0 +1,10 @@
+.env
+.env.*
+*.pem
+*.key
+*.fsdb
+*.vcd
+__pycache__/
+.Xil/
+simv*
+csrc/
